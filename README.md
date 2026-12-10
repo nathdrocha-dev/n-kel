@@ -11,3 +11,4 @@ Durante o desenvolvimento, apliquei conceitos fundamentais de desenvolvimento Fr
 Este projeto foi desenvolvido durante minha formação em Desenvolvimento Front-end pela Growdev e representa a aplicação prática dos conhecimentos adquiridos na construção de interfaces modernas, funcionais e voltadas para uma boa experiência do usuário.
 
 Teste da automação de revisão de código
+Outro teste
