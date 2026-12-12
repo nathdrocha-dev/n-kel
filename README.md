@@ -9,6 +9,3 @@ Transações: apresenta todas as movimentações cadastradas, facilitando o acom
 
 Durante o desenvolvimento, apliquei conceitos fundamentais de desenvolvimento Front-end, como organização da interface, manipulação do DOM, responsividade, experiência do usuário (UI/UX) e boas práticas de programação em JavaScript.
 Este projeto foi desenvolvido durante minha formação em Desenvolvimento Front-end pela Growdev e representa a aplicação prática dos conhecimentos adquiridos na construção de interfaces modernas, funcionais e voltadas para uma boa experiência do usuário.
-
-Teste da automação de revisão de código
-Testando
