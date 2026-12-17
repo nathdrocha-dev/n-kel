@@ -1,6 +1,4 @@
 const mymodal = new bootstrap.Modal(document.getElementById("register-modal"));
-let logged = sessionStorage.getItem("logged");
-const session = localStorage.getItem("session");
 checklogged();
 document.getElementById("fazer-login").addEventListener("submit", function(e){
     e.preventDefault();
@@ -33,6 +31,10 @@ document.getElementById("criar-conta").addEventListener("submit", function(e){
         alert("Preencha a senha com no mínimo 4 dígitos");
         return;
     };
+    if(getAccount(email)){
+        alert("Este e-mail já está cadastrado");
+        return;
+    };
     account({
         login: email,
         senha: password,
@@ -41,16 +43,6 @@ document.getElementById("criar-conta").addEventListener("submit", function(e){
     mymodal.hide();
     alert("Conta criada com sucesso");
 });
-function checklogged(){
-    if(session){
-        sessionStorage.setItem("logged", session);
-        logged = session;
-    };
-    if(logged){
-        saveSession(logged, session);
-        window.location.href = "home.html";
-    };
-};
 function account(data){
     localStorage.setItem(data.login, JSON.stringify(data));
 };
